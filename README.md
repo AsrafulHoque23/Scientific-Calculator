@@ -2,7 +2,7 @@
 
 A responsive, browser-based scientific calculator built with plain HTML, CSS and JavaScript. No frameworks or libraries, no installation needed.
 
-**Live demo:** [PASTE YOUR LIVE SERVER LINK HERE](PASTE-YOUR-LIVE-LINK-HERE)
+**Live demo:**  https://asrafulhoque23.github.io/Scientific-Calculator/
 
 ## Features
 
@@ -73,4 +73,5 @@ A responsive, browser-based scientific calculator built with plain HTML, CSS and
 ## Author
 
 **YOUR NAME**
-GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+Asraful Hoque
+GitHub: https://github.com/AsrafulHoque23
