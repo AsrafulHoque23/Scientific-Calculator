@@ -1,0 +1,245 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    background:#070b14;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:clamp(8px, 2vw, 32px);
+}
+
+.calculator{
+    width:min(100%, 980px);
+    background:#141922;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:28px;
+    padding:clamp(12px, 2vw, 26px);
+    box-shadow:0 25px 60px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+.screen{
+    background:linear-gradient(135deg,#323c49,#121821);
+    border-radius:18px;
+    padding:clamp(16px, 2.5vw, 30px);
+    margin-bottom:clamp(10px, 1.5vw, 24px);
+    border:1px solid rgba(255,255,255,.12);
+    min-height:clamp(96px, 14vw, 170px);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    gap:8px;
+}
+
+.expression{
+    color:#7eb6ff;
+    font-size:clamp(14px, 1.8vw, 24px);
+    text-align:right;
+    min-height:24px;
+    word-break:break-all;
+}
+
+#display{
+    background:none;
+    border:none;
+    outline:none;
+    color:#fff;
+    font-size:clamp(26px, 4vw, 58px);
+    text-align:right;
+    width:100%;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:clamp(8px, 1vw, 16px);
+}
+
+.top-functions{
+    display:grid;
+    grid-template-columns:repeat(6, minmax(0, 1fr));
+    gap:clamp(6px, .8vw, 12px);
+}
+
+.main-pad{
+    display:grid;
+    grid-template-columns:clamp(84px, 18vw, 150px) 1fr;
+    gap:clamp(6px, .8vw, 14px);
+    align-items:stretch;
+}
+
+.operators{
+    display:grid;
+    grid-template-rows:repeat(4, minmax(0, 1fr));
+    gap:clamp(6px, .8vw, 12px);
+}
+
+.numbers{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:clamp(6px, .8vw, 12px);
+}
+
+button{
+    width:100%;
+    min-height:clamp(44px, 6vw, 72px);
+    border:none;
+    border-radius:16px;
+    font-size:clamp(12px, 1.6vw, 20px);
+    cursor:pointer;
+    color:#fff;
+    transition:.18s;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 8px 18px rgba(0,0,0,.35);
+}
+
+button:hover{
+    transform:translateY(-2px);
+    filter:brightness(1.08);
+}
+
+button:active{
+    transform:scale(.97);
+}
+
+.memory,
+.function,
+.number,
+.delete,
+.zero{
+    background:linear-gradient(#3b4453,#262d39);
+}
+
+.operator{
+    background:linear-gradient(#ff9800,#d97500);
+    font-size:clamp(18px, 2.5vw, 34px);
+}
+
+.clear{
+    background:linear-gradient(#ff5353,#db2d2d);
+}
+
+.equal{
+    background:linear-gradient(#6ba92f,#568c26);
+    font-size:clamp(18px, 2.5vw, 34px);
+    grid-column:2 / span 2;
+}
+
+.zero{
+    grid-column:1 / span 2;
+}
+
+.number{
+    font-size:clamp(16px, 2vw, 24px);
+}
+
+.delete{
+    font-size:clamp(12px, 1.6vw, 20px);
+}
+
+.memory{
+    font-size:clamp(11px, 1.3vw, 17px);
+}
+
+.function{
+    font-size:clamp(11px, 1.3vw, 18px);
+}
+
+@media(max-width:750px){
+    .top-functions{
+        grid-template-columns:repeat(4, minmax(0, 1fr));
+    }
+
+    .main-pad{
+        grid-template-columns:1fr;
+    }
+
+    .operators{
+        grid-template-columns:repeat(4, minmax(0, 1fr));
+        grid-template-rows:none;
+    }
+
+    .numbers{
+        grid-template-columns:repeat(3, minmax(0, 1fr));
+    }
+
+    .equal{
+        grid-column:2 / span 2;
+    }
+}
+
+@media(max-width:520px){
+    body{
+        padding:0;
+        align-items:stretch;
+    }
+
+    .calculator{
+        width:100%;
+        min-height:100vh;
+        border-radius:0;
+        padding:8px;
+    }
+
+    .screen{
+        min-height:96px;
+        padding:12px;
+        margin-bottom:8px;
+    }
+
+    .expression{
+        font-size:12px;
+        min-height:18px;
+    }
+
+    #display{
+        font-size:24px;
+    }
+
+    .buttons{
+        gap:6px;
+    }
+
+    .top-functions{
+        grid-template-columns:repeat(4, minmax(0, 1fr));
+        gap:5px;
+    }
+
+    .main-pad{
+        gap:6px;
+    }
+
+    .operators,
+    .numbers{
+        gap:5px;
+    }
+
+    button{
+        min-height:40px;
+        border-radius:10px;
+        font-size:11px;
+    }
+
+    .number{
+        font-size:13px;
+    }
+
+    .operator,
+    .equal{
+        font-size:16px;
+    }
+
+    .memory,
+    .function,
+    .delete{
+        font-size:10px;
+    }
+
+    .numbers{
+        grid-template-columns:repeat(3, minmax(0, 1fr));
+    }
+}

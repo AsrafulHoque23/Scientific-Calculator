@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Calculator</title>
+<link rel="icon" type="image/x-icon" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="calculator">
+    <div class="screen">
+        <div class="expression" id="history">DEG</div>
+        <input type="text" id="display" readonly value="0">
+    </div>
+
+    <div class="buttons">
+        <div class="top-functions">
+            <button class="memory" onclick="memoryClear()">MC</button>
+            <button class="memory" onclick="memoryRecall()">MR</button>
+            <button class="memory" onclick="memoryAdd()">M+</button>
+            <button class="memory" onclick="memorySubtract()">M−</button>
+
+            <button class="clear" onclick="clearDisplay()">AC</button>
+            <button class="delete" onclick="backspace()">DEL</button>
+
+            <button class="function" onclick="append('(')">(</button>
+            <button class="function" onclick="append(')')">)</button>
+            <button class="function" onclick="appendConstant('PI')">π</button>
+            <button class="function" onclick="appendConstant('E')">e</button>
+            <button class="function" onclick="appendFunction('sin(')">sin</button>
+            <button class="function" onclick="appendFunction('cos(')">cos</button>
+            <button class="function" onclick="appendFunction('tan(')">tan</button>
+            <button class="function" onclick="appendFunction('log(')">log</button>
+            <button class="function" onclick="appendFunction('ln(')">ln</button>
+            <button class="function" onclick="appendFunction('sqrt(')">√x</button>
+            <button class="function" onclick="appendFunction('abs(')">abs</button>
+            <button class="function" onclick="appendFunction('exp(')">exp</button>
+            <button class="function" onclick="appendFunction('asin(')">asin</button>
+            <button class="function" onclick="appendFunction('acos(')">acos</button>
+            <button class="function" onclick="appendFunction('atan(')">atan</button>
+            <button class="function" onclick="square()">x²</button>
+            <button class="function" onclick="cube()">x³</button>
+            <button class="function" onclick="factorialButton()">n!</button>
+        </div>
+
+        <div class="main-pad">
+            <div class="operators">
+                <button class="operator" onclick="append('/')">÷</button>
+                <button class="operator" onclick="append('*')">×</button>
+                <button class="operator" onclick="append('-')">−</button>
+                <button class="operator" onclick="append('+')">+</button>
+            </div>
+
+            <div class="numbers">
+                <button class="number" onclick="append('7')">7</button>
+                <button class="number" onclick="append('8')">8</button>
+                <button class="number" onclick="append('9')">9</button>
+
+                <button class="number" onclick="append('4')">4</button>
+                <button class="number" onclick="append('5')">5</button>
+                <button class="number" onclick="append('6')">6</button>
+
+                <button class="number" onclick="append('1')">1</button>
+                <button class="number" onclick="append('2')">2</button>
+                <button class="number" onclick="append('3')">3</button>
+
+                <button class="number zero" onclick="append('0')">0</button>
+                <button class="number" onclick="append('.')">.</button>
+                <button class="equal" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
