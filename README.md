@@ -72,6 +72,6 @@ A responsive, browser-based scientific calculator built with plain HTML, CSS and
 
 ## Author
 
-**YOUR NAME**
-Asraful Hoque
+**Asraful Hoque**
+
 GitHub: https://github.com/AsrafulHoque23
